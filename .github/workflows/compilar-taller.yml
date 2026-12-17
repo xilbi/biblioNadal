@@ -1,0 +1,52 @@
+name: Compilar Taller dels Elfs
+
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - 'joc-taller-elfs/**'
+      - '.github/workflows/compilar-taller.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descarregar repositori
+        uses: actions/checkout@v4
+
+      - name: Preparar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: joc-taller-elfs/package-lock.json
+
+      - name: Instal·lar dependències
+        working-directory: joc-taller-elfs
+        run: npm ci
+
+      - name: Compilar joc
+        working-directory: joc-taller-elfs
+        run: npm run build
+
+      - name: Publicar fitxers compilats dins del repositori
+        run: |
+          rm -rf taller-dels-elfs
+          mkdir -p taller-dels-elfs
+          cp -R joc-taller-elfs/dist/. taller-dels-elfs/
+
+      - name: Guardar la versió compilada
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add taller-dels-elfs
+          if git diff --cached --quiet; then
+            echo "No hi ha canvis per publicar"
+          else
+            git commit -m "Publica Taller dels Elfs compilat"
+            git push
+          fi
