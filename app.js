@@ -8,7 +8,7 @@ const JOCS_NADAL = [
     icona: "🎁",
     x: 43, // Porcentaje horizontal en la imagen (zona caldera/tren/elfos)
     y: 48, // Porcentaje vertical en la imagen
-    url: "#taller-dels-elfs" // Sustituye por la URL real del juego
+    url: "./taller-dels-elfs/"
   },
   {
     id: "lectura-nadalenca",
@@ -16,7 +16,7 @@ const JOCS_NADAL = [
     icona: "📖",
     x: 61, // Porcentaje horizontal (zona elfo leyendo sobre los escalones del libro)
     y: 59, // Porcentaje vertical
-    url: "#lectura-nadalenca" // Sustituye por la URL real del juego
+    url: "lectura-nadalenca" // Sustituye por la URL real del juego
   }
   /* Ejemplo para añadir un 3er juego en el futuro:
   ,{
