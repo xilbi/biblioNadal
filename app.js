@@ -5,7 +5,7 @@ const JOCS_NADAL = [
   {
     id: "taller-elfs",
     titol: "Taller dels elfs",
-    icona: "🎁",
+    icona: "📖",
     x: 43, // Porcentaje horizontal en la imagen (zona caldera/tren/elfos)
     y: 48, // Porcentaje vertical en la imagen
     url: "./taller-dels-elfs/"
@@ -17,15 +17,14 @@ const JOCS_NADAL = [
     x: 61, // Porcentaje horizontal (zona elfo leyendo sobre los escalones del libro)
     y: 59, // Porcentaje vertical
     url: "lectura-nadalenca" // Sustituye por la URL real del juego
-  }
-  /* Ejemplo para añadir un 3er juego en el futuro:
-  ,{
-    id: "pista-gel",
-    titol: "Aventura sobre gel",
-    icona: "⛸️",
-    x: 22,
-    y: 74,
-    url: "https://..."
+  },
+  {
+    id: "ratoliBiblio",
+    titol: "Ratolí a la biblio",
+    icona: "📖",
+    x: 22, // Porcentaje horizontal (zona elfo leyendo sobre los escalones del libro)
+    y: 65, // Porcentaje vertical
+    url: "ratoliBiblio" // Sustituye por la URL real del juego
   }
   */
 ];
