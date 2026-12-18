@@ -16,7 +16,7 @@ const JOCS_NADAL = [
     icona: "📖",
     x: 61, // Porcentaje horizontal (zona elfo leyendo sobre los escalones del libro)
     y: 59, // Porcentaje vertical
-    url: "lectura-nadalenca" // Sustituye por la URL real del juego
+    url: "lectura-nadalenca.html" // Sustituye por la URL real del juego
   },
   {
     id: "ratoliBiblio",
@@ -24,7 +24,7 @@ const JOCS_NADAL = [
     icona: "📖",
     x: 22, // Porcentaje horizontal (zona elfo leyendo sobre los escalones del libro)
     y: 65, // Porcentaje vertical
-    url: "ratoliBiblio" // Sustituye por la URL real del juego
+    url: "ratoliBiblio.html" // Sustituye por la URL real del juego
   }
 ];
 
