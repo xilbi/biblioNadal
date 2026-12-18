@@ -26,7 +26,6 @@ const JOCS_NADAL = [
     y: 65, // Porcentaje vertical
     url: "ratoliBiblio" // Sustituye por la URL real del juego
   }
-  */
 ];
 
 // 1. Renderizar puntos interactivos y barra inferior
